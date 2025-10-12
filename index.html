@@ -1,0 +1,1154 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Yoga Awareness - Find Your Inner Peace Through Yoga</title>
+    <meta name="description" content="Discover yoga tutorials, posture guides, and practice reminders for physical and mental well-being">
+    <meta name="keywords" content="yoga, meditation, wellness, health, exercises, mindfulness">
+    <meta name="author" content="Yoga Awareness">
+    <link rel="icon" type="image/x-icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🧘</text></svg>">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700&family=Montserrat:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        body {
+            font-family: 'Montserrat', sans-serif;
+            line-height: 1.6;
+            color: #333;
+            background-color: #f8fafb;
+            overflow-x: hidden;
+        }
+        
+        h1, h2, h3, h4 {
+            font-family: 'Playfair Display', serif;
+            font-weight: 600;
+            color: #2a6259;
+        }
+        
+        .container {
+            width: 90%;
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+        
+        /* Header Styles */
+        header {
+            background: linear-gradient(to right, #4a9b8d, #6bc2b1);
+            color: white;
+            padding: 1.5rem 0;
+            box-shadow: 0 2px 15px rgba(0, 0, 0, 0.1);
+            position: sticky;
+            top: 0;
+            z-index: 100;
+        }
+        
+        .header-content {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+        
+        .logo {
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+        
+        .logo i {
+            font-size: 2rem;
+        }
+        
+        .logo h1 {
+            font-size: 1.8rem;
+            color: white;
+        }
+        
+        nav ul {
+            display: flex;
+            list-style: none;
+            gap: 2rem;
+        }
+        
+        nav a {
+            color: white;
+            text-decoration: none;
+            font-weight: 500;
+            transition: all 0.3s ease;
+            padding: 0.5rem 0;
+            position: relative;
+        }
+        
+        nav a:after {
+            content: '';
+            position: absolute;
+            width: 0;
+            height: 2px;
+            bottom: 0;
+            left: 0;
+            background-color: white;
+            transition: width 0.3s ease;
+        }
+        
+        nav a:hover:after {
+            width: 100%;
+        }
+        
+        .cta-button {
+            background: white;
+            color: #2a6259;
+            border: none;
+            padding: 0.6rem 1.5rem;
+            border-radius: 30px;
+            font-weight: 600;
+            cursor: pointer;
+            transition: all 0.3s ease;
+        }
+        
+        .cta-button:hover {
+            background: #f0f7f5;
+            transform: translateY(-2px);
+            box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+        }
+        
+        /* Hero Section */
+        .hero {
+            background: linear-gradient(rgba(255, 255, 255, 0.9), rgba(242, 250, 248, 0.9)), url('data:image/svg+xml;utf8,<svg xmlns="http://www.w3.org/2000/svg" width="100" height="100" viewBox="0 0 100 100"><rect width="100" height="100" fill="%23f8fafb"/><path d="M0,50 L100,50 M50,0 L50,100" stroke="%236bc2b1" stroke-width="1" stroke-opacity="0.2"/></svg>');
+            padding: 4rem 0;
+            text-align: center;
+        }
+        
+        .hero-content {
+            max-width: 800px;
+            margin: 0 auto;
+        }
+        
+        .hero h2 {
+            font-size: 2.8rem;
+            margin-bottom: 1.5rem;
+            color: #2a6259;
+        }
+        
+        .hero p {
+            font-size: 1.2rem;
+            color: #4a736c;
+            margin-bottom: 2rem;
+        }
+        
+        .hero-buttons {
+            display: flex;
+            justify-content: center;
+            gap: 1rem;
+            margin-top: 2rem;
+        }
+        
+        .primary-btn {
+            background: #2a6259;
+            color: white;
+            border: none;
+            padding: 0.8rem 2rem;
+            border-radius: 30px;
+            font-weight: 600;
+            cursor: pointer;
+            transition: all 0.3s ease;
+        }
+        
+        .primary-btn:hover {
+            background: #1d4a43;
+            transform: translateY(-2px);
+            box-shadow: 0 4px 12px rgba(42, 98, 89, 0.3);
+        }
+        
+        .secondary-btn {
+            background: transparent;
+            color: #2a6259;
+            border: 2px solid #2a6259;
+            padding: 0.8rem 2rem;
+            border-radius: 30px;
+            font-weight: 600;
+            cursor: pointer;
+            transition: all 0.3s ease;
+        }
+        
+        .secondary-btn:hover {
+            background: rgba(42, 98, 89, 0.1);
+            transform: translateY(-2px);
+        }
+        
+        /* Features Section */
+        .features {
+            padding: 5rem 0;
+            background: white;
+        }
+        
+        .section-title {
+            text-align: center;
+            margin-bottom: 3rem;
+        }
+        
+        .section-title h2 {
+            font-size: 2.2rem;
+            position: relative;
+            display: inline-block;
+            padding-bottom: 1rem;
+        }
+        
+        .section-title h2:after {
+            content: '';
+            position: absolute;
+            width: 60px;
+            height: 3px;
+            background: #6bc2b1;
+            bottom: 0;
+            left: 50%;
+            transform: translateX(-50%);
+        }
+        
+        .features-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 2rem;
+        }
+        
+        .feature-card {
+            background: #f8fafb;
+            border-radius: 12px;
+            padding: 2rem;
+            text-align: center;
+            transition: all 0.3s ease;
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.05);
+        }
+        
+        .feature-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 10px 25px rgba(0, 0, 0, 0.1);
+        }
+        
+        .feature-icon {
+            background: #e8f4f1;
+            width: 70px;
+            height: 70px;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin: 0 auto 1.5rem;
+        }
+        
+        .feature-icon i {
+            font-size: 2rem;
+            color: #2a6259;
+        }
+        
+        .feature-card h3 {
+            margin-bottom: 1rem;
+            font-size: 1.4rem;
+        }
+        
+        /* Tutorials Section */
+        .tutorials {
+            padding: 5rem 0;
+            background: #f0f7f5;
+        }
+        
+        .tutorials-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 2rem;
+        }
+        
+        .tutorial-card {
+            background: white;
+            border-radius: 12px;
+            overflow: hidden;
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.05);
+            transition: all 0.3s ease;
+        }
+        
+        .tutorial-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 10px 25px rgba(0, 0, 0, 0.1);
+        }
+        
+        .tutorial-img {
+            height: 200px;
+            position: relative;
+            overflow: hidden;
+        }
+        
+        .tutorial-img iframe {
+            width: 100%;
+            height: 100%;
+            border: none;
+        }
+        
+        .tutorial-content {
+            padding: 1.5rem;
+        }
+        
+        .tutorial-content h3 {
+            margin-bottom: 0.5rem;
+        }
+        
+        .tutorial-meta {
+            display: flex;
+            justify-content: space-between;
+            color: #6a7c79;
+            font-size: 0.9rem;
+            margin-bottom: 1rem;
+        }
+        
+        /* Posture Guide */
+        .posture-guide {
+            padding: 5rem 0;
+            background: white;
+        }
+        
+        .poses-container {
+            display: flex;
+            gap: 2rem;
+            overflow-x: auto;
+            padding: 1rem 0.5rem;
+            scrollbar-width: thin;
+        }
+        
+        .pose-card {
+            flex: 0 0 250px;
+            background: #f8fafb;
+            border-radius: 12px;
+            overflow: hidden;
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.05);
+            cursor: pointer;
+            transition: all 0.3s ease;
+        }
+        
+        .pose-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 10px 25px rgba(0, 0, 0, 0.1);
+        }
+        
+        .pose-img {
+            height: 200px;
+            background: linear-gradient(to right, #8dd0c5, #6bc2b1);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+        
+        .pose-img img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+        }
+        
+        .pose-content {
+            padding: 1.5rem;
+        }
+        
+        .pose-content h3 {
+            margin-bottom: 0.5rem;
+        }
+        
+        /* Pose Modal */
+        .modal {
+            display: none;
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background-color: rgba(0, 0, 0, 0.7);
+            z-index: 1000;
+            align-items: center;
+            justify-content: center;
+        }
+        
+        .modal-content {
+            background-color: white;
+            padding: 2rem;
+            border-radius: 12px;
+            max-width: 600px;
+            width: 90%;
+            max-height: 90vh;
+            overflow-y: auto;
+            position: relative;
+        }
+        
+        .close-modal {
+            position: absolute;
+            top: 1rem;
+            right: 1rem;
+            font-size: 1.5rem;
+            cursor: pointer;
+            color: #2a6259;
+        }
+        
+        /* Reminder Section */
+        .reminders {
+            padding: 5rem 0;
+            background: #f0f7f5;
+            text-align: center;
+        }
+        
+        .reminder-box {
+            background: white;
+            max-width: 600px;
+            margin: 0 auto;
+            padding: 3rem;
+            border-radius: 12px;
+            box-shadow: 0 5px 25px rgba(0, 0, 0, 0.08);
+        }
+        
+        .reminder-box h3 {
+            margin-bottom: 1.5rem;
+        }
+        
+        .reminder-form {
+            display: flex;
+            flex-direction: column;
+            gap: 1rem;
+        }
+        
+        .form-group {
+            text-align: left;
+        }
+        
+        .form-group label {
+            display: block;
+            margin-bottom: 0.5rem;
+            font-weight: 500;
+        }
+        
+        .form-group input, .form-group select {
+            width: 100%;
+            padding: 0.8rem 1rem;
+            border: 1px solid #d1e0dd;
+            border-radius: 8px;
+            font-family: 'Montserrat', sans-serif;
+        }
+        
+        /* Notification */
+        .notification {
+            position: fixed;
+            bottom: 20px;
+            right: 20px;
+            background-color: #2a6259;
+            color: white;
+            padding: 1rem 2rem;
+            border-radius: 8px;
+            box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+            display: none;
+            z-index: 1000;
+        }
+        
+        /* Footer */
+        footer {
+            background: #2a6259;
+            color: white;
+            padding: 3rem 0 1.5rem;
+        }
+        
+        .footer-content {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 2rem;
+            margin-bottom: 2rem;
+        }
+        
+        .footer-column h3 {
+            color: white;
+            margin-bottom: 1.5rem;
+            font-size: 1.4rem;
+        }
+        
+        .footer-column ul {
+            list-style: none;
+        }
+        
+        .footer-column ul li {
+            margin-bottom: 0.8rem;
+        }
+        
+        .footer-column a {
+            color: #cce6e1;
+            text-decoration: none;
+            transition: all 0.3s ease;
+        }
+        
+        .footer-column a:hover {
+            color: white;
+            padding-left: 5px;
+        }
+        
+        .social-links {
+            display: flex;
+            gap: 1rem;
+            margin-top: 1.5rem;
+        }
+        
+        .social-links a {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            width: 40px;
+            height: 40px;
+            background: rgba(255, 255, 255, 0.1);
+            border-radius: 50%;
+            transition: all 0.3s ease;
+        }
+        
+        .social-links a:hover {
+            background: rgba(255, 255, 255, 0.2);
+            transform: translateY(-3px);
+        }
+        
+        .copyright {
+            text-align: center;
+            padding-top: 2rem;
+            border-top: 1px solid rgba(255, 255, 255, 0.1);
+            color: #9cc6bf;
+            font-size: 0.9rem;
+        }
+        
+        /* Loading Animation */
+        .loader {
+            display: none;
+            width: 48px;
+            height: 48px;
+            border: 5px solid #f3f3f3;
+            border-radius: 50%;
+            border-top: 5px solid #2a6259;
+            animation: spin 1s linear infinite;
+            margin: 20px auto;
+        }
+        
+        @keyframes spin {
+            0% { transform: rotate(0deg); }
+            100% { transform: rotate(360deg); }
+        }
+        
+        /* Back to Top Button */
+        .back-to-top {
+            position: fixed;
+            bottom: 30px;
+            right: 30px;
+            background: #2a6259;
+            color: white;
+            width: 50px;
+            height: 50px;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            cursor: pointer;
+            transition: all 0.3s ease;
+            opacity: 0;
+            visibility: hidden;
+            z-index: 999;
+        }
+        
+        .back-to-top.show {
+            opacity: 1;
+            visibility: visible;
+        }
+        
+        .back-to-top:hover {
+            background: #1d4a43;
+            transform: translateY(-3px);
+        }
+        
+        /* Responsive Design */
+        @media (max-width: 768px) {
+            .header-content {
+                flex-direction: column;
+                gap: 1rem;
+            }
+            
+            nav ul {
+                gap: 1.2rem;
+                flex-wrap: wrap;
+                justify-content: center;
+            }
+            
+            .hero h2 {
+                font-size: 2.2rem;
+            }
+            
+            .hero-buttons {
+                flex-direction: column;
+                align-items: center;
+            }
+            
+            .reminder-box {
+                padding: 2rem;
+            }
+            
+            .tutorials-grid {
+                grid-template-columns: 1fr;
+            }
+            
+            .back-to-top {
+                bottom: 20px;
+                right: 20px;
+                width: 45px;
+                height: 45px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <!-- Header -->
+    <header>
+        <div class="container">
+            <div class="header-content">
+                <div class="logo">
+                    <i class="fas fa-spa"></i>
+                    <h1>Yoga Awareness</h1>
+                </div>
+                <nav>
+                    <ul>
+                        <li><a href="#" class="nav-link" data-section="hero">Home</a></li>
+                        <li><a href="#" class="nav-link" data-section="tutorials">Tutorials</a></li>
+                        <li><a href="#" class="nav-link" data-section="posture-guide">Postures</a></li>
+                        <li><a href="#" class="nav-link" data-section="reminders">Reminders</a></li>
+                    </ul>
+                </nav>
+                <button class="cta-button" id="signup-btn">Sign Up</button>
+            </div>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero" id="hero">
+        <div class="container">
+            <div class="hero-content">
+                <h2>Find Your Inner Peace Through Yoga</h2>
+                <p>Discover the transformative power of yoga with our guided tutorials, posture guides, and personalized practice reminders for both physical and mental well-being.</p>
+                <div class="hero-buttons">
+                    <button class="primary-btn" id="start-trial">Start Free Trial</button>
+                    <button class="secondary-btn" id="learn-more">Learn More</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Features Section -->
+    <section class="features" id="features">
+        <div class="container">
+            <div class="section-title">
+                <h2>What We Offer</h2>
+            </div>
+            <div class="features-grid">
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-video"></i>
+                    </div>
+                    <h3>Yoga Tutorials</h3>
+                    <p>Step-by-step guided sessions for all skill levels, from beginner to advanced practitioners.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-heart"></i>
+                    </div>
+                    <h3>Health Benefits</h3>
+                    <p>Learn how yoga improves flexibility, strength, mental clarity, and overall well-being.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-user-md"></i>
+                    </div>
+                    <h3>Posture Guides</h3>
+                    <p>Detailed instructions and alignment tips for each yoga pose to practice safely.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-bell"></i>
+                    </div>
+                    <h3>Practice Reminders</h3>
+                    <p>Customizable reminders to help you maintain a consistent yoga practice routine.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Tutorials Section -->
+    <section class="tutorials" id="tutorials">
+        <div class="container">
+            <div class="section-title">
+                <h2>Popular Tutorials</h2>
+            </div>
+            <div class="tutorials-grid">
+                <div class="tutorial-card">
+                    <div class="tutorial-img">
+                        <iframe src="https://www.youtube.com/embed/v7AYKMP6rOE" title="Yoga for Beginners" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+                    </div>
+                    <div class="tutorial-content">
+                        <h3>Yoga for Beginners</h3>
+                        <div class="tutorial-meta">
+                            <span><i class="far fa-clock"></i> 26 min</span>
+                            <span><i class="fas fa-signal"></i> Beginner</span>
+                        </div>
+                        <p>A perfect starting point for yoga newcomers. Learn basic poses and breathing techniques.</p>
+                    </div>
+                </div>
+                <div class="tutorial-card">
+                    <div class="tutorial-img">
+                        <iframe src="https://www.youtube.com/embed/4pKly2JojMw" title="Yoga for Flexibility" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+                    </div>
+                    <div class="tutorial-content">
+                        <h3>Flexibility Deep Dive</h3>
+                        <div class="tutorial-meta">
+                            <span><i class="far fa-clock"></i> 35 min</span>
+                            <span><i class="fas fa-signal"></i> Intermediate</span>
+                        </div>
+                        <p>Increase your flexibility with this focused session that targets hamstrings, hips, and shoulders.</p>
+                    </div>
+                </div>
+                <div class="tutorial-card">
+                    <div class="tutorial-img">
+                        <iframe src="https://www.youtube.com/embed/4TLHLNX65-4?si=twSIbGP81FiSYv6F" title="Evening Yoga" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+                    </div>
+                    <div class="tutorial-content">
+                        <h3>Restorative Evening</h3>
+                        <div class="tutorial-meta">
+                            <span><i class="far fa-clock"></i> 30 min</span>
+                            <span><i class="fas fa-signal"></i> All Levels</span>
+                        </div>
+                        <p>Wind down from your day with this calming practice that focuses on gentle stretches and breathing.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Posture Guide Section -->
+    <section class="posture-guide" id="posture-guide">
+        <div class="container">
+            <div class="section-title">
+                <h2>Yoga Posture Guide</h2>
+            </div>
+            <div class="poses-container">
+                <div class="pose-card" data-pose="downward-dog">
+                    <div class="pose-img">
+                        <img src="https://www.shutterstock.com/image-vector/man-doing-adho-mukha-svanasana-600nw-2179964363.jpg" alt="Downward Dog Pose">
+                    </div>
+                    <div class="pose-content">
+                        <h3>Downward Dog</h3>
+                        <p>Strengthens arms and legs while stretching hamstrings and calves.</p>
+                    </div>
+                </div>
+                <div class="pose-card" data-pose="tree-pose">
+                    <div class="pose-img">
+                        <img src="https://static.vecteezy.com/system/resources/previews/015/397/726/non_2x/young-man-practicing-yoga-with-tree-pose-vrksasana-asana-stand-on-one-leg-flat-illustration-isolated-on-white-background-vector.jpg" alt="Tree Pose">
+                    </div>
+                    <div class="pose-content">
+                        <h3>Tree Pose</h3>
+                        <p>Improves balance and focus while strengthening legs and core.</p>
+                    </div>
+                </div>
+                <div class="pose-card" data-pose="warrior">
+                    <div class="pose-img">
+                        <img src="https://pocketyoga.com/assets/images/full/WarriorII_R.png" alt="Warrior II Pose">
+                    </div>
+                    <div class="pose-content">
+                        <h3>Warrior II</h3>
+                        <p>Builds strength in legs and core while improving concentration.</p>
+                    </div>
+                </div>
+                <div class="pose-card" data-pose="child">
+                    <div class="pose-img">
+                        <img src="https://www.shutterstock.com/image-vector/man-doing-childs-pose-stretch-600nw-2102646070.jpg" alt="Child's Pose">
+                    </div>
+                    <div class="pose-content">
+                        <h3>Child's Pose</h3>
+                        <p>Calms the brain and provides a gentle stretch for the back.</p>
+                    </div>
+                </div>
+                <div class="pose-card" data-pose="mountain">
+                    <div class="pose-img">
+                        <img src="https://pocketyoga.com/assets/images/full/MountainArmsSide.png" alt="Mountain Pose">
+                    </div>
+                    <div class="pose-content">
+                        <h3>Mountain Pose</h3>
+                        <p>Foundation for all standing poses, improves posture and balance.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Pose Modal -->
+    <div class="modal" id="pose-modal">
+        <div class="modal-content">
+            <span class="close-modal">&times;</span>
+            <div id="modal-body">
+                <!-- Content will be inserted by JavaScript -->
+            </div>
+        </div>
+    </div>
+
+    <!-- Reminder Section -->
+    <section class="reminders" id="reminders">
+        <div class="container">
+            <div class="section-title">
+                <h2>Daily Practice Reminders</h2>
+            </div>
+            <div class="reminder-box">
+                <h3>Set Your Yoga Practice Schedule</h3>
+                <p>Receive personalized reminders to maintain your practice routine</p>
+                <form class="reminder-form" id="reminder-form">
+                    <div class="form-group">
+                        <label for="email">Email Address</label>
+                        <input type="email" id="email" placeholder="Enter your email" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="time">Preferred Practice Time</label>
+                        <select id="time" required>
+                            <option value="">Select a time</option>
+                            <option>Morning (6am - 9am)</option>
+                            <option>Mid-day (11am - 2pm)</option>
+                            <option>Evening (5pm - 8pm)</option>
+                            <option>Night (8pm - 10pm)</option>
+                        </select>
+                    </div>
+                    <div class="form-group">
+                        <label for="frequency">Practice Frequency</label>
+                        <select id="frequency" required>
+                            <option value="">Select frequency</option>
+                            <option>Daily</option>
+                            <option>3 times per week</option>
+                            <option>5 times per week</option>
+                            <option>Weekends only</option>
+                        </select>
+                    </div>
+                    <div class="loader" id="form-loader"></div>
+                    <button type="submit" class="primary-btn">Set Reminders</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Notification -->
+    <div class="notification" id="notification">
+        <span id="notification-text"></span>
+    </div>
+
+    <!-- Back to Top Button -->
+    <div class="back-to-top" id="back-to-top">
+        <i class="fas fa-chevron-up"></i>
+    </div>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-column">
+                    <h3>Yoga Awareness</h3>
+                    <p>Helping you achieve physical and mental well-being through the practice of yoga.</p>
+                    <div class="social-links">
+                        <a href="#"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="#"><i class="fab fa-youtube"></i></a>
+                    </div>
+                </div>
+                <div class="footer-column">
+                    <h3>Quick Links</h3>
+                    <ul>
+                        <li><a href="#" class="nav-link" data-section="hero">Home</a></li>
+                        <li><a href="#" class="nav-link" data-section="tutorials">Tutorials</a></li>
+                        <li><a href="#" class="nav-link" data-section="posture-guide">Posture Guide</a></li>
+                        <li><a href="#" class="nav-link" data-section="reminders">Reminders</a></li>
+                    </ul>
+                </div>
+                <div class="footer-column">
+                    <h3>Resources</h3>
+                    <ul>
+                        <li><a href="#">Yoga for Beginners</a></li>
+                        <li><a href="#">Meditation Techniques</a></li>
+                        <li><a href="#">Breathing Exercises</a></li>
+                        <li><a href="#">Yoga Equipment</a></li>
+                        <li><a href="#">Blog & Articles</a></li>
+                    </ul>
+                </div>
+                <div class="footer-column">
+                    <h3>Contact Us</h3>
+                    <ul>
+                        <li><i class="fas fa-envelope"></i> support@yogaawareness.com</li>
+                        <li><i class="fas fa-phone"></i> +1 (555) 123-4567</li>
+                        <li><i class="fas fa-map-marker-alt"></i> 123 Wellness St, Mindful City</li>
+                    </ul>
+                </div>
+            </div>
+            <div class="copyright">
+                <p>&copy; 2024 Yoga Awareness. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        // Pose data with detailed information
+        const poseData = {
+            "downward-dog": {
+                title: "Downward-Facing Dog (Adho Mukha Svanasana)",
+                description: "Downward-Facing Dog is a foundational yoga pose that stretches and strengthens the entire body.",
+                benefits: [
+                    "Strengthens arms, shoulders, and legs",
+                    "Stretches hamstrings, calves, and arches",
+                    "Relieves back pain and sciatica",
+                    "Calms the mind and relieves stress"
+                ],
+                steps: [
+                    "Start on your hands and knees with wrists under shoulders and knees under hips",
+                    "Tuck your toes and lift your hips up and back",
+                    "Straighten your legs as much as comfortable without locking your knees",
+                    "Press firmly through your hands and rotate your upper arms outward",
+                    "Keep your head between your arms, don't let it hang",
+                    "Hold for 5-10 breaths"
+                ],
+                tips: [
+                    "If your hamstrings are tight, keep a slight bend in your knees",
+                    "Focus on lengthening your spine rather than straightening your legs",
+                    "Press your heels toward the floor, but don't worry if they don't touch"
+                ]
+            },
+            "tree-pose": {
+                title: "Tree Pose (Vrksasana)",
+                description: "Tree Pose is a balancing posture that improves focus and stability while strengthening the legs.",
+                benefits: [
+                    "Improves balance and stability",
+                    "Strengthens legs, ankles, and core",
+                    "Stretches inner thighs, groin, and shoulders",
+                    "Improves concentration and focus"
+                ],
+                steps: [
+                    "Start standing with feet together",
+                    "Shift weight to your left foot and place right foot on your left inner thigh",
+                    "Press foot into thigh and thigh back into foot",
+                    "Bring hands to prayer position at your heart",
+                    "Focus on a fixed point in front of you to maintain balance",
+                    "Option to raise arms overhead like branches of a tree",
+                    "Hold for 5-8 breaths then switch sides"
+                ],
+                tips: [
+                    "Don't place foot directly on the knee joint, but above or below",
+                    "Keep your hips level and facing forward",
+                    "If balancing is difficult, start with your foot on your ankle instead of thigh"
+                ]
+            },
+            "warrior": {
+                title: "Warrior II (Virabhadrasana II)",
+                description: "Warrior II is a powerful standing pose that builds strength and stamina while improving concentration.",
+                benefits: [
+                    "Strengthens legs and ankles",
+                    "Stretches groins, chest, and shoulders",
+                    "Stimulates abdominal organs",
+                    "Increases stamina and concentration"
+                ],
+                steps: [
+                    "Stand with feet wide apart (about 4 feet)",
+                    "Turn your right foot out 90 degrees and left foot in slightly",
+                    "Align your right heel with left arch",
+                    "Bend your right knee until thigh is parallel to floor",
+                    "Extend arms parallel to floor, gazing over right fingertips",
+                    "Keep shoulders relaxed and torso centered",
+                    "Hold for 5-10 breaths then switch sides"
+                ],
+                tips: [
+                    "Keep your bent knee directly over your ankle, not beyond it",
+                    "Engage your core to protect your lower back",
+                    "Press through the outer edge of your back foot"
+                ]
+            },
+            "child": {
+                title: "Child's Pose (Balasana)",
+                description: "Child's Pose is a resting posture that calms the nervous system and provides a gentle stretch to the back.",
+                benefits: [
+                    "Calms the brain and relieves stress",
+                    "Gently stretches hips, thighs, and ankles",
+                    "Relieves back and neck pain",
+                    "Promotes relaxation and introspection"
+                ],
+                steps: [
+                    "Kneel on the floor with big toes touching and knees hip-width apart",
+                    "Sit back on your heels and fold forward",
+                    "Rest your forehead on the floor",
+                    "Extend arms forward or alongside your body with palms up",
+                    "Relax your shoulders and breathe deeply",
+                    "Hold for as long as comfortable"
+                ],
+                tips: [
+                    "If your forehead doesn't reach the floor, use a pillow or block",
+                    "Widen your knees if you need more room for your belly",
+                    "Focus on breathing into your back to feel it expand with each inhale"
+                ]
+            },
+            "mountain": {
+                title: "Mountain Pose (Tadasana)",
+                description: "Mountain Pose is the foundation for all standing poses, promoting alignment, balance, and body awareness.",
+                benefits: [
+                    "Improves posture and body awareness",
+                    "Strengthens thighs, knees, and ankles",
+                    "Firms abdomen and buttocks",
+                    "Relieves sciatica and reduces flat feet"
+                ],
+                steps: [
+                    "Stand with feet together or hip-width apart",
+                    "Distribute weight evenly through both feet",
+                    "Engage thigh muscles and lift knee caps",
+                    "Lengthen your tailbone toward the floor",
+                    "Broaden across your collarbones and roll shoulders back",
+                    "Arms at your sides with palms facing forward",
+                    "Hold for 5-8 breaths while maintaining awareness"
+                ],
+                tips: [
+                    "Imagine a straight line from your earlobe to your ankle",
+                    "Don't lock your knees; keep a slight micro-bend",
+                    "Feel rooted through your feet while reaching upward through the crown of your head"
+                ]
+            }
+        };
+
+        // DOM Elements
+        const poseCards = document.querySelectorAll('.pose-card');
+        const poseModal = document.getElementById('pose-modal');
+        const modalBody = document.getElementById('modal-body');
+        const closeModal = document.querySelector('.close-modal');
+        const reminderForm = document.getElementById('reminder-form');
+        const formLoader = document.getElementById('form-loader');
+        const notification = document.getElementById('notification');
+        const notificationText = document.getElementById('notification-text');
+        const navLinks = document.querySelectorAll('.nav-link');
+        const signupBtn = document.getElementById('signup-btn');
+        const startTrialBtn = document.getElementById('start-trial');
+        const learnMoreBtn = document.getElementById('learn-more');
+        const backToTopBtn = document.getElementById('back-to-top');
+
+        // Show pose details when a pose card is clicked
+        poseCards.forEach(card => {
+            card.addEventListener('click', () => {
+                const poseName = card.getAttribute('data-pose');
+                const pose = poseData[poseName];
+                
+                if (pose) {
+                    modalBody.innerHTML = `
+                        <h2>${pose.title}</h2>
+                        <p>${pose.description}</p>
+                        
+                        <h3>Benefits:</h3>
+                        <ul>
+                            ${pose.benefits.map(benefit => `<li>${benefit}</li>`).join('')}
+                        </ul>
+                        
+                        <h3>Steps:</h3>
+                        <ol>
+                            ${pose.steps.map(step => `<li>${step}</li>`).join('')}
+                        </ol>
+                        
+                        <h3>Tips:</h3>
+                        <ul>
+                            ${pose.tips.map(tip => `<li>${tip}</li>`).join('')}
+                        </ul>
+                    `;
+                    
+                    poseModal.style.display = 'flex';
+                }
+            });
+        });
+
+        // Close modal when X is clicked
+        closeModal.addEventListener('click', () => {
+            poseModal.style.display = 'none';
+        });
+
+        // Close modal when clicking outside content
+        window.addEventListener('click', (e) => {
+            if (e.target === poseModal) {
+                poseModal.style.display = 'none';
+            }
+        });
+
+        // Handle reminder form submission
+        reminderForm.addEventListener('submit', (e) => {
+            e.preventDefault();
+            
+            const email = document.getElementById('email').value;
+            const time = document.getElementById('time').value;
+            const frequency = document.getElementById('frequency').value;
+            
+            if (email && time && frequency) {
+                // Show loading animation
+                formLoader.style.display = 'block';
+                
+                // Simulate form submission
+                setTimeout(() => {
+                    formLoader.style.display = 'none';
+                    showNotification(`Reminders set for ${frequency} at ${time}. We'll email you at ${email}`);
+                    reminderForm.reset();
+                }, 1500);
+            }
+        });
+
+        // Show notification function
+        function showNotification(message) {
+            notificationText.textContent = message;
+            notification.style.display = 'block';
+            
+            setTimeout(() => {
+                notification.style.display = 'none';
+            }, 5000);
+        }
+
+        // Smooth scrolling for navigation
+        navLinks.forEach(link => {
+            link.addEventListener('click', (e) => {
+                e.preventDefault();
+                const targetSection = link.getAttribute('data-section');
+                const section = document.getElementById(targetSection);
+                
+                if (section) {
+                    section.scrollIntoView({ behavior: 'smooth' });
+                }
+            });
+        });
+
+        // Button functionality
+        signupBtn.addEventListener('click', () => {
+            document.getElementById('reminders').scrollIntoView({ behavior: 'smooth' });
+        });
+
+        startTrialBtn.addEventListener('click', () => {
+            showNotification("Started your 7-day free trial! Check your email for details.");
+        });
+
+        learnMoreBtn.addEventListener('click', () => {
+            document.getElementById('features').scrollIntoView({ behavior: 'smooth' });
+        });
+
+        // Back to top functionality
+        window.addEventListener('scroll', () => {
+            if (window.pageYOffset > 300) {
+                backToTopBtn.classList.add('show');
+            } else {
+                backToTopBtn.classList.remove('show');
+            }
+        });
+
+        backToTopBtn.addEventListener('click', () => {
+            window.scrollTo({ top: 0, behavior: 'smooth' });
+        });
+
+        // Initialize page with a welcome message after load
+        window.addEventListener('load', () => {
+            setTimeout(() => {
+                showNotification("Welcome to Yoga Awareness! Start your journey to wellness today.");
+            }, 1000);
+        });
+    </script>
+</body>
+</html>
